@@ -12,5 +12,7 @@ A2) This is a known issue, there isn't any WAILA support in SSR yet, we're curre
 Q3) This mod is garbage, there's other spawner mods!  
 A3) This isn't a question, more of a statement of opinion, move along please.
 
+Q4) The textures look great who did them?
+A4) My good friend Corvus Urro made the textures!
 Mod Roadmap  
 If myself and UnstoppableN get full control over Soul Shards: Reborn here is where we will publically comment on our mod roadmap (What we've got planned, what we're working on etc)
