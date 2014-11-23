@@ -8,7 +8,7 @@ Once you've got enough souls in your shard to level it up to at least level 1, y
 To create a Soul Shard, we have two methods for you;  
 
 ###Method A)  
-Create a diamond shaped structure with endstone, netherrack and glowstone in the center, then right click the glowstone with a diamond and you will get your shard.  
+Create a diamond shaped structure with 8 Endstone, 4 Netherrack and 1 Glowstone in the centre, then right click the Glowstone with a Diamond and you will get your [[Soul Shard|Soul-Shard]].  
 
 ###Method B)  
-If you've enabled "The Old Ways" You will need Corrupted Essence which can be obtained by cooking Soul Sand inside a furnace and combining the resulting [[Vile Dust|Vile-Dust]] with Glowstone Dust on a crafting grid. You need at least 2 Corrupted Essence to be able to make a Soul Shard, one for the Soul Forge which is Corrupted Essence in the centre of the crafting grid with 3 Obsidian along the bottom and the rest Cobblestone, then use the Corrupted Essence to cook a vanilla Diamond into a Soul Shard.
+If you've enabled "The Old Ways" You will need [[Corrupted Essence|Corrupted-Essence]] which can be obtained by cooking Soul Sand inside a furnace and combining the resulting [[Vile Dust|Vile-Dust]] with Glowstone Dust on a crafting grid. You need at least 2 [[Corrupted Essence|Corrupted-Essence]] to be able to make a [[Soul Shard|Soul-Shard]], one for the [[Soul Forge|Soul-Forge]] which is [[Corrupted Essence|Corrupted-Essence]] in the centre of the crafting grid with 3 Obsidian along the bottom and the rest Cobblestone, then use the [[Corrupted Essence|Corrupted-Essence]] to cook a vanilla Diamond into a [[Soul Shard|Soul-Shard]].
