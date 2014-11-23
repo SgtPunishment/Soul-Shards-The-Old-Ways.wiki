@@ -12,5 +12,5 @@ A3) This isn't a question, more of a statement of opinion, move along please.
 Q4) The textures look great who did them?  
 A4) My good friend Corvus Urro made some of the textures, whilst Nenivar made the original textures.
 
-Q5) I've enabled The Old Ways via in game config editing but I can't create any of the items
+Q5) I've enabled The Old Ways via in game config editing but I can't create any of the items  
 A5) If you've enabled The Old Ways via the in game config editor, you will need to restart minecraft for the changes to take effect
