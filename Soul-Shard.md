@@ -4,7 +4,7 @@ The Soul Shard is the most important item of the mod.
 To create a Soul Shard, we have two methods for you;  
 
 ###Method A)  
-Create a diamond shaped structure with 8 Endstone, 4 Netherrack and 1 Glowstone in the centre, then right click the Glowstone with a Diamond and you will get your [[Soul Shard|Soul-Shard]]. 
+Create a diamond shaped structure with 8 Endstone, 4 Netherrack and 1 Glowstone in the centre, then right click the Glowstone with a Diamond and you will get your [[Soul Shard|Soul-Shard]].  
 ![Structure](http://i.imgur.com/B15QfA4.png)
 
 ###Method B)  
@@ -15,3 +15,6 @@ To use the Soul Shard you must place it on your hotbar when you want to capture 
 To use the Soul Shard inside a [[Soul Cage|Soul-Cage]] you right click with the shard in hand on the [[cage|Soul-Cage]] and it will be placed inside.
 
 All the different levels ([[Tiers|Tier]]) will govern what your [[Soul Cage|Soul-Cage]] will do, for example a level 5 Shard will respond to Redstone signals whilst a level 1 Shard will not.
+
+###Method B Recipe
+![Soul Shard](http://i.imgur.com/D9tTiqj.png)
