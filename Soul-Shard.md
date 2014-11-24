@@ -14,4 +14,4 @@ To use the Soul Shard you must place it on your hotbar when you want to capture 
 
 To use the Soul Shard inside a [[Soul Cage|Soul-Cage]] you right click with the shard in hand on the [[cage|Soul-Cage]] and it will be placed inside.
 
-All the different levels ([[Tiers|Tiers]]) will govern what your [[Soul Cage|Soul-Cage]] will do, for example a level 5 Shard will respond to Redstone signals whilst a level 1 Shard will not.
+All the different levels ([[Tiers|Tier]]) will govern what your [[Soul Cage|Soul-Cage]] will do, for example a level 5 Shard will respond to Redstone signals whilst a level 1 Shard will not.
