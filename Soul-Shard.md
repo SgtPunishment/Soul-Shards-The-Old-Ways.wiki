@@ -1,7 +1,13 @@
 Soul Shard
 ---
 The Soul Shard is the most important item of the mod.  
-In order to create a Soul Shard you need to craft a [[Soul Forge|Soul-Forge]] first and place a Diamond and a [[Corrupted Essence|Corrupted-Essence]] inside the [[Soul Forge|Soul-Forge]] and it will begin smelting the Diamond into a Soul Shard.
+To create a Soul Shard, we have two methods for you;  
+
+###Method A)  
+Create a diamond shaped structure with 8 Endstone, 4 Netherrack and 1 Glowstone in the centre, then right click the Glowstone with a Diamond and you will get your [[Soul Shard|Soul-Shard]].  
+
+###Method B)  
+If you've enabled "The Old Ways" You will need [[Corrupted Essence|Corrupted-Essence]] which can be obtained by cooking Soul Sand inside a furnace and combining the resulting [[Vile Dust|Vile-Dust]] with Glowstone Dust on a crafting grid. You need at least 2 [[Corrupted Essence|Corrupted-Essence]] to be able to make a [[Soul Shard|Soul-Shard]], one for the [[Soul Forge|Soul-Forge]] which is [[Corrupted Essence|Corrupted-Essence]] in the centre of the crafting grid with 3 Obsidian along the bottom and the rest Cobblestone, then use the [[Corrupted Essence|Corrupted-Essence]] to cook a vanilla Diamond into a [[Soul Shard|Soul-Shard]].  
 
 To use the Soul Shard you must place it on your hotbar when you want to capture the soul of the desired mob, once you have killed for example a Zombie, the Shard you placed on your hotbar will now only capture the souls of Zombies, you can right click with your Soul Shard on a Vanilla Zombie Spawner and it will break it and give your Soul Shard 200 souls (Default value).
 
