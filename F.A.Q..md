@@ -1,10 +1,10 @@
 #F.A.Q.  
 ___
-Q1) EnderIO & Project:Red won't power the soul cages  
-A1) This is a known issue, we've half resolved this with EnderIO
+Q1) Can you add the anvil exploit back in?  
+A1) No, this was an exploit random shards to level up one shard regardless of mob type? Now, if it was limited to say 2 tier 3 zombie shards to make a tier 4, then we may consider it.
 
-Q2) The Soul Cage is saying "Empty Soul Cage" in WAILA even when there's a shard in it  
-A2) This is a known issue, there isn't any WAILA support in SSR yet, we're currently looking for up to date documentation
+Q2) Why did you nerf the Infinite Mob Essence exploit with MFR?  
+A2) It broke the balance of MFR
 
 Q3) This mod is garbage, there's other spawner mods!  
 A3) This isn't a question, more of a statement of opinion, move along please.
