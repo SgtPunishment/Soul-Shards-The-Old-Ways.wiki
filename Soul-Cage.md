@@ -1,8 +1,8 @@
 Soul Cage
 ---
-The Soul Cage acts very much like a vanilla monster spawner, but with one huge difference, It is a special block which is used with a [[Soul Shard|Soul-Shard]] to spawn the type of mob which a Soul Shard has been bound to, but it spawns much more rapidly (Depending on the [[tier|Tier]]) than a vanilla monster spawner.
+The Soul Cage functions similar to the vanilla monster spawner, but with some significant differences, It is a special block that is used with [[Soul Shards|Soul-Shard]] to spawn the mobs that the Soul Shard is bound to, but its spawn speed is changed (The exact speed depends on the [[tier|Tier]]).
 
-To use a Soul Cage it has to be placed in the world and then with a bound tiered [[Soul Shard|Soul-Shard]] in hand, right click the Soul Cage. When the conditions of the Soul Shard Tier have been met, mob's will start to spawn almost immediately at a pre-set rate dictated by the Tier of the Soul Shard. If the Shard is a Tier 5, the Soul Cage will then respond to redstone signals activating (Or deactivating it if the invert redstone config is enabled).
+To use a Soul Cage place it in the world, it must then be right-clicked with with a bound tiered [[Soul Shard|Soul-Shard]] in hand. The soul cage will then start spawning mobs as long as the environmental conditions (which are determined by the [[tier|Tier]] of the [[soul shard|Soul-Shard]]) are met. Mob's will start to spawn at a pre-set rate dictated by the Tier of the Soul Shard. If the cage has a Tier 5 Shard then the Soul Cage will then respond to redstone signals, activating the spawner when it is powered (or the opposite if the invert redstone setting in the config is enabled).
 
 #Recipe  
 ![Soul Cage](http://i.imgur.com/wmVY4n3.png)
