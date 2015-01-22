@@ -1,6 +1,6 @@
 Soul Sword
 ===
-The Soul Sword was originally called the Vile Sword when ShadwDrgn created it, but for the purpose of this mod, we've named it the Soul Sword, currently it's only half a heart more damaging than an iron sword, but once we've finished the sword will be better than diamond.
+The Soul Sword was originally called the Vile Sword when ShadwDrgn created it, but for the purpose of this mod, we've named it the Soul Sword, due to the lengthy process and amount of resources required we have made the soul tools do twice as much damage as diamond tools.
 
 
 #Recipe
