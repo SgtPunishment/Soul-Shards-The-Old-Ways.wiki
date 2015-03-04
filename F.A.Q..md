@@ -14,3 +14,6 @@ A4) My good friend Corvus Urro made some of the textures, whilst Nenivar made th
 
 Q5) I've enabled The Old Ways via in game config editing but I can't create any of the items  
 A5) If you've enabled The Old Ways via the in game config editor, you will need to restart minecraft for the changes to take effect
+
+Q6) I have a crash report with Caused by: java.lang.IllegalArgumentException: Duplicate enchantment id!  
+A6) Change the Enchantment ID
