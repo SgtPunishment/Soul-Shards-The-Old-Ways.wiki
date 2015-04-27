@@ -1,10 +1,7 @@
 Welcome to the official Soul Shards: The Old Ways wiki!
 
-This is the place to come for all official wiki news, as well as some basic getting started guides
+The name of this version of soul shards was intended as a return to the intended format of shard creation as set by ShadwDrgn, with the soul forge and the other tools.
 
-It allows you to create a shard known as a [[Soul Shard|Soul-Shard]] that will collect the souls of any mob (minus boss types) you slay.
+But, it's all changing now, the mod is taking a new wider direction, and the Urro Update is the cornerstone update to get us started in that direction.
 
-Once you've got enough souls in your [[shard|Soul-Shard]] to level it up to at least [[level|Soul-Shard#tiers]] 1, you can then create a [[Soul Cage|Soul-Cage]], once the [[shard|Soul-Shard]] has been placed (Right click the cage with a valid [[shard|Soul-Shard]] in hand) it will then act as a vanilla spawner, but the higher the [[tiered|Soul-Shard#tiers]] [[shard|Soul-Shard]], the better the spawn rates.
-
-Don't forget to check out this video by my good friend Xogue  
-[Soul Shards: The Old Ways Mod Spotlight by Xogue](https://www.youtube.com/watch?v=Gv56sMSHpLk)
+This update introduces a number of new blocks, such as the xenolith and petrified wood, a few new items and changes to the recipes, as well as some established mechanics getting changed, you can still choose between the ritual creation or the forge creation, but the ritual creation has changed a bit, instead of endstone you'll require xenolith, if you want to find out more, please read through this wiki.
