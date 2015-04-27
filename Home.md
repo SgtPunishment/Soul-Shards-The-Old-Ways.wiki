@@ -1,4 +1,4 @@
-Welcome to the official Soul Shards: The Old Ways wiki!
+![Soul Shards: The Old Ways Wiki](http://i.imgur.com/Rk7XgJ2.png)
 
 The name of this version of soul shards was intended as a return to the intended format of shard creation as set by ShadwDrgn, with the [[soul forge|Soul-Forge]] and the other tools.
 
